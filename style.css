@@ -1,0 +1,106 @@
+/* My personal webpage styling - Made by Aditya Verma  */
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f0f4f8;
+  color: #333;
+  margin: 0;
+  padding: 0;
+}
+
+/* Main box */
+.container {
+  max-width: 700px;
+  margin: 50px auto;
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  padding: 30px;
+  text-align: center;
+}
+
+/* Profile image */
+img {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: 20px;
+  border: 3px solid #0077cc;
+}
+
+/* Headings and text */
+h1 {
+  color: #0077cc;
+  margin-bottom: 10px;
+}
+
+p {
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+.social-links a {
+  color: #0077cc;
+  text-decoration: none;
+  margin: 0 5px;
+}
+.social-links a:hover {
+  text-decoration: underline;
+}
+
+.container {
+  padding: 40px 30px;
+  margin-top: 60px;
+}
+
+img:hover {
+  transform: scale(1.05);
+  transition: 0.3s ease;
+}
+.social-links {
+  margin-top: 20px;
+}
+
+.social-links a {
+  color: #0077cc;
+  font-size: 28px;
+  margin: 0 10px;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.social-links {
+  margin-top: 20px;
+}
+
+.social-links a {
+  font-size: 30px;
+  margin: 0 12px;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+/* Instagram official color */
+.social-links a:first-child {
+  color: #E1306C;
+}
+.social-links a:first-child:hover {
+  color: #C13584; /* slightly darker pink on hover */
+  transform: scale(1.2);
+}
+
+/* GitHub official color */
+.social-links a:last-child {
+  color: #181717;
+}
+.social-links a:last-child:hover {
+  color: #333; /* slightly lighter black on hover */
+  transform: scale(1.2);
+}
+
+.social-links a.instagram i {
+  background: linear-gradient(45deg, #FCAF45, #F77737, #C13584, #E1306C);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
